@@ -1,0 +1,40 @@
+{
+  "type": "UnitFactory",
+  "size": 3,
+  "configurable": false,
+  "fogRadius": 3,
+  "category": "units",
+  "consumes": {
+    "power": 2
+  },
+  "plans": [
+    {
+      "unit": "01a-alpha",
+      "requirements": [
+        "silver/20",
+        "iron/30",
+        "depleted-benite/15"
+      ],
+      "time": 2150
+    }
+  ],
+ research: {
+    parent: "10a-blade-fabricator",
+    objectives: [
+        {
+            type: "OnSector",
+            preset: "outpost"
+        }
+    ]
+}
+  "requirements": [
+    "silver/200",
+    "iron/230",
+    "depleted-benite/100"
+  ]
+  "researchCost": [
+    "silver/200"
+    "iron/200"
+    "depleted-benite/200"
+  ]
+}

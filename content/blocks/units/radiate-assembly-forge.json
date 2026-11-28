@@ -1,0 +1,44 @@
+type: UnitAssembler
+name: Atom Forger
+description: Forges atom units using blocks and unit. Needs oxygen to weild its components together. This branch splits the unit into 2 distict tech tree by using module upgraders
+size: 4
+health: 1500
+category: units
+droneType: tank-assembler-drone
+areaSize: 8
+"buildTime": 1500
+research: 10k-unit-reformer 
+requirements: [
+  benite/500
+  iron/650
+  amalgam/300
+  depleted-benite/335
+]
+plans: [
+  {
+    type: AssemblerUnitPlan
+    unit: 01b-beta
+    requirements: [
+      nap-02k-kere-wall/2
+      nap-02j-large-be-wall/4
+      nap-01a-alpha/2
+    ]
+    time: 1750
+  }
+  {
+    type: AssemblerUnitPlan
+    unit: 01c-gamma
+    requirements: [
+      nap-02k-kere-wall/5
+      nap-02j-large-be-wall/4
+      nap-01a-alpha/4
+    ]
+    time: 1955
+  }
+]
+squareSprite: false
+consumes: {
+  power: 4
+  liquid: oxygen/0.5
+}
+researchCostMultiplier: 0.5
