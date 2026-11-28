@@ -1,0 +1,48 @@
+type: GenericCrafter
+name: Molten Benite Cooler
+description: Cools molten benite with nitrogen to produce depleted benite which can be used in many experimental techs.
+size: 4
+health: 2500
+craftTime: 350
+researchCostMultiplier: 0.5
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+    type: DrawRegion
+    suffix: -bottom
+  }
+  {
+    type: DrawLiquidTile
+    padding: 3
+    drawLiquid: nitrogen
+  }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: -glow
+      color: c68f57
+    }
+  ]
+}
+consumes: {
+  "power": 5,
+  liquids: [
+    nitrogen/0.5
+    molten-depleted-benite/0.5
+]
+}
+ambientSound: loopHum
+ambientSoundVolume: 0.1
+category: crafting
+research: benite-decay-chamber
+requirements: [
+  steel/50
+  iron/145
+  amalgam/75
+  tatrotriolite-crystal/5
+]
+"outputItem": "depleted-benite/2"
+group: heat

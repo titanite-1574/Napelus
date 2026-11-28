@@ -1,0 +1,58 @@
+	"outlineColor": "3F3E44",
+  "name": Beta
+  description: An upgrade of alpha. Now equiped with lasers which can pierce through anything but with a cost of it being slower 
+  "type": "mech",
+	"speed": 0.5,
+	"hitSize": 12,
+	"health": 1850,
+	"faceTarget": true,
+	"armor": 5,
+	"range": 150,
+	"rotateSpeed": 1,
+"mechFrontSway": 0.2,
+"mechSideSway": 0.1,
+"mechStepParticles": true,
+"mechStepShake": 0.5,
+	"allowLegStep": true,
+	"hovering": false,
+targetAir: true
+weapons: [
+{
+    x: 10
+    y: 0
+    reload: 60
+    rotate: false
+    rotateSpeed: 0.75
+    mirror: true
+    alternate: false
+    shootSound: shootLancer
+    shootSoundVolume: 0.2
+    shake: 1
+    shootY: 5
+    recoil: 2
+    layerOffset: -0.0001
+    name: beta-laser-lance
+    parentizeEffects: true
+    bullet: {
+      layer: 116
+      type: LaserBulletType
+      colors: [
+        BCFFBA,
+        ffffff
+      ]
+      damage: 50
+      status: benite-radiated
+      statusDuration: 95
+      sideAngle: 45
+      sideLength: 35
+      sideWidth: 1
+      pierce: true
+      pierceBuilding: true
+    }
+  }
+]
+research: {
+    parent: 10a-blade-fabricator
+}
+researchCostMultiplier: 0
+alwaysUnlock: true

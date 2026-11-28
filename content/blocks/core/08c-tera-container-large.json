@@ -1,0 +1,27 @@
+type: StorageBlock
+name: Large Tera Container
+description: Store items in a safe place. More durable than the smaller one
+size: 3
+health: 1250
+itemCapacity: 1000
+category: effect
+research: {
+  parent: 08c-tera-container
+  objectives: [
+    {
+      type: OnSector
+      preset: caverns
+    }
+  ]
+}
+requirements: [
+  benite/50
+  iron/55
+  teralite/100
+]
+squareSprite: false
+researchCost: [
+  benite/100
+  iron/110
+  teralite/200
+]

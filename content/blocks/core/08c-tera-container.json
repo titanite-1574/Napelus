@@ -1,0 +1,25 @@
+type: StorageBlock
+name: Tera Container
+description: Store items in a safe place
+size: 2
+health: 550
+itemCapacity: 150
+category: effect
+research: {
+  parent: 04b-rail-ducts
+  objectives: [
+    {
+      type: OnSector
+      preset: snowy-river
+    }
+  ]
+}
+requirements: [
+  iron/55
+  teralite/70
+]
+squareSprite: false
+researchCost: [
+  iron/110
+  teralite/140
+]

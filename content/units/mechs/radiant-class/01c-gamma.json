@@ -1,0 +1,103 @@
+	"outlineColor": "3F3E44",
+  "name": Gamma
+  description: An upgrade of Beta. Fires a volley of radioactive shells dealing AOE damage. Also equipped with secondary guns which also deals radiation damage.
+  "type": "mech",
+	"speed": 0.3,
+	"hitSize": 16,
+	"health": 3550,
+	"faceTarget": true,
+	"armor": 10,
+	"range": 150,
+	"rotateSpeed": 0.7,
+"mechFrontSway": 0.4,
+"mechSideSway": 0.5,
+"mechStepParticles": true,
+"mechStepShake": 0.5,
+	"allowLegStep": true,
+	"hovering": false,
+targetAir: true
+weapons: [
+  {
+name: gamma-secondary
+x: 11
+y: -3
+mirror: true
+layerOffset: 0.01
+top: true
+rotate: true
+reload: 5
+recoil: 1
+shootY: 5
+shootSound: normalShoot
+ejectEffect: none
+bullet: {
+    type: BasicBulletType,
+    speed: 7
+    lifetime: 15
+    damage: 5
+    width: 7
+    height: 10
+    status: benite-radiated
+statusDuration: 75
+    trailColor: BCFFBA
+      trailWidth: 1.5
+      trailLength: 5
+      backColor: BCFFBA
+      frontColor: BCFFBA
+      hitColor: BCFFBA
+    shootEffect: "shootSmall"
+    smokeEffect: "shootSmallSmoke"
+    ammoMultiplier: 5
+    collidesTiles: true
+    hitEffect: pointHit
+}
+}
+{
+name: gamma-piercer
+x: 12
+y: 0
+mirror: true
+layerOffset: -0.01
+top: false
+rotate: false
+reload: 95
+recoil: 1
+shootY: 5
+shootSound: normalShoot
+ejectEffect: none
+shoot: {
+type: ShootSpread
+shots: 5
+shotDelay: 3
+spread: 0
+}
+bullet: {
+    type: ArtilleryBulletType,
+    speed: 3
+    lifetime: 65
+    splashDamage: 45
+    splashDamageRadius: 25
+    inaccuracy: 5
+    width: 7
+    height: 10
+    status: benite-radiated
+    statusDuration: 75
+    trailColor: BCFFBA
+      trailWidth: 1.5
+      trailLength: 5
+      backColor: BCFFBA
+      frontColor: BCFFBA
+      hitColor: BCFFBA
+    shootEffect: "shootSmall"
+    smokeEffect: "shootSmallSmoke"
+    ammoMultiplier: 5
+    collidesTiles: true
+    hitEffect: pointHit
+ }
+}
+]
+research: {
+    parent: 10a-blade-fabricator
+}
+researchCostMultiplier: 0
+alwaysUnlock: true

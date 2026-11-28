@@ -1,0 +1,60 @@
+	"outlineColor": "3F3E44",
+  "name": Alpha
+  description: An experimental unit from the depleted benite tech, made from an ordinary keris which was converted and researched. Shoots bullets that deals radiation damage overtime.
+  "type": "mech",
+	"speed": 0.8,
+	"hitSize": 8,
+	"health": 655,
+	"faceTarget": true,
+	"armor": 2,
+	"range": 50,
+	"rotateSpeed": 4,
+"mechFrontSway": 0.3,
+"mechSideSway": 0.3,
+"mechStepParticles": true,
+"mechStepShake": 0.3,
+	"allowLegStep": true,
+	"hovering": false,
+targetAir: true
+weapons: [
+{
+name: alpha-radiate-gun
+x: 6
+y: 0
+mirror: true
+layerOffset: -0.01
+top: false
+rotate: false
+reload: 5
+recoil: 1
+shootY: 5
+shootSound: normalShoot
+ejectEffect: none
+bullet: {
+    type: BasicBulletType,
+    speed: 7
+    lifetime: 15
+    damage: 5
+    width: 7
+    height: 10
+    status: benite-radiated
+statusDuration: 75
+    trailColor: BCFFBA
+      trailWidth: 1.5
+      trailLength: 5
+      backColor: BCFFBA
+      frontColor: BCFFBA
+      hitColor: BCFFBA
+    shootEffect: "shootSmall"
+    smokeEffect: "shootSmallSmoke"
+    ammoMultiplier: 5
+    collidesTiles: true
+    hitEffect: pointHit
+}
+}
+]
+research: {
+    parent: 10a-blade-fabricator
+}
+researchCostMultiplier: 0
+alwaysUnlock: true
