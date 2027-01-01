@@ -1,0 +1,36 @@
+type: HeatConductor
+health: 245
+size: 2
+category: crafting
+research: reinforced-heat-director
+requirements: [
+  iron/10
+  teralite/5
+  amalgam/5
+]
+regionRotated1: 1
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawHeatOutput
+      rotOffset: -1
+    }
+    {
+      type: DrawHeatOutput
+    }
+    {
+      type: DrawHeatOutput
+      rotOffset: 1
+    }
+    {
+      type: DrawHeatInput
+      suffix: -heat
+    }
+  ]
+}
+group: heat
+splitHeat: true
