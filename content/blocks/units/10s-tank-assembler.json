@@ -34,7 +34,7 @@ plans: [
       nap-03b-harm/2
       nap-reinforced-treads/4
     ]
-    time: 3300
+    time: 6000
   }
   {
     type: AssemblerUnitPlan
