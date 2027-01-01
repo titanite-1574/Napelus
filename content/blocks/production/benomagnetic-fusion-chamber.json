@@ -1,0 +1,86 @@
+{
+  "size": 5
+  "type": "GenericCrafter",
+  "name":  "Benomagnetic Fusion Chamber"
+  "description": "A fusion chamber that uses Depleted Benite, Magnetite and Iron to create a alloy. The reaction releases high ammount of heat and gamma rays. Also outputs radioactive waste."
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawRegion"
+         suffix: -bottom
+      }
+      {
+        "type": "DrawCrucibleFlame",
+        "flameColor": "656462"
+        "flameRadiusScl": 1
+        "circleStroke": 0
+        "flameRad": 10
+        "particleRad": 10
+      },
+      { 
+        "type": DrawDefault 
+      }
+    ]
+  },
+  "hasPower": true,
+  "hasItems": true,
+  "itemCapacity": 35,
+  "craftTime": 450,
+  "craftEffect": {
+    "type": "ParticleEffect",
+    "line": true,
+    "particles": 0,
+    "lifetime": 50,
+    "length": 25,
+    "cone": -360,
+    "lenFrom": 5,
+    "lenTo": 0,
+    "colorFrom": "7A8CDC",
+    "colorTo": "FFFFFFF"
+  },
+  "updateEffect": "none",
+  "consumes": {
+    "power": 3,
+    "items": {
+      "items": [
+        "depleted-benite/6",
+        "magnetite/10",
+        "iron/15"
+      ]
+    }
+  },
+  "requirements": [
+    "steel/150",
+    "amalgam/350",
+    "magnetite/250",
+    "kerenium/100",
+    "tatrotriolite-crystal/50",
+    "carbide/340",
+    "benite/100"
+  ],
+  "category": "crafting",
+  research: {
+    parent: "mol-benite-cooler",
+    objectives: [
+        {
+            type: "OnSector",
+            preset: "arrival"
+        }
+    ]
+},
+  "researchCost": [
+   "steel/2500",
+    "amalgam/3500",
+    "magnetite/2500",
+    "kerenium/5000",
+    "tatrotriolite-crystal/500",
+    "carbide/5400",
+    "benite/8000"
+] 
+  outputItems: [
+  benimagnetic-alloy/2
+  radioactive-waste/6
+]
+    shownPlanets: [napelus,Stella]
+}

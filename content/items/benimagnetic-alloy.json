@@ -1,0 +1,7 @@
+name: Benimagnetic alloy
+description: An alloy combined from depleted benite and magnetite along with some iron. Important in experimental gamma techonology and capble of blocking gamma radiation.
+research: depleted-benite 
+radioactivity: 0.2
+hardness: 10
+healthScaling: 0.25
+shownPlanets: [napelus,Stella]

@@ -1,0 +1,7 @@
+name: Radioactive Waste
+description: This is radioactive waste, highly radioactive and dangerous. A byproduct of fusion reaction in formation of an alloy. It has absolutely no use and can only be dispose by using incinerators
+research: depleted-benite 
+radioactivity: 5
+hardness: 10
+healthScaling: 0.25
+shownPlanets: [napelus,Stella]
